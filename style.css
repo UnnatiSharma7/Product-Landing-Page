@@ -1,0 +1,354 @@
+/* Navbar container background */
+.custom-navbar {
+  background: var(--nav-bg);
+  /* backdrop-filter: blur(6px); optional: glass effect */
+  transition: background 0.3s ease;
+}
+
+/* Remove default Bootstrap hover */
+.custom-navbar .nav-link {
+  color: var(--nav-text);
+  font-weight: 500;
+  margin-left: 20px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+  background: var(--nav-bg); /* default bg */
+}
+
+/* Hover background */
+.custom-navbar .nav-link:hover {
+  color: var(--nav-hover);
+  background-color: var(--nav-hover-bg); /* new background */
+  transform: translateY(-2px);
+}
+
+/* Active state */
+.custom-navbar .nav-link.active {
+  color: var(--nav-active);
+  background-color: var(--nav-active-bg); /* active background */
+  border-bottom: none; /* optional: border hata diya */
+  border-radius: 6px;
+}
+
+/* Hero CTA Button */
+.cta-btn {
+  background: #0d6efd;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  border: none;
+}
+
+/* Hover Effect */
+.cta-btn:hover {
+  background: #0b5ed7;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Optional hero image styling */
+.hero-img {
+  max-width: 90%;
+  border-radius: 15px;
+}
+
+#features {
+  background: var(--section-bg);
+}
+
+#testimonials {
+  color: var(--text-color);
+}
+
+#testimonials .review,
+#testimonials h5 {
+  color: var(--text-color);
+}
+
+.feature-card {
+  background: white;
+  border-radius: 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 12px 20px rgba(0, 0, 0, 0.12);
+}
+
+.feature-card h4 {
+  font-weight: 600;
+}
+
+.feature-icon {
+  width: 60px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.pricing-card {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.pricing-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Highlighted middle card */
+.highlighted {
+  border: 2px solid #4f46e5;
+  transform: scale(1.05);
+  position: relative;
+}
+
+/* Badge styling */
+.badge-custom {
+  position: absolute;
+  top: -12px;
+  right: 50%;
+  transform: translateX(50%);
+  background: #4f46e5;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+}
+/* Light grey background for answers */
+./* FAQ Question Button */
+/* FAQ Item Wrapper */
+.faq-item {
+  width: 100%;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--faq-border);
+}
+
+/* Question Button */
+.faq-question {
+  width: 100%;
+  background: var(--faq-bg);
+  padding: 16px 18px;
+  font-size: 18px;
+  font-weight: 500;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 10px 10px 0 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  color: var(--faq-text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Active question background */
+.faq-question.active {
+  background: var(--faq-bg-active);
+}
+
+/* Arrow Icon */
+.arrow-icon {
+  border: solid var(--arrow-color);
+  border-width: 0 3px 3px 0;
+  padding: 5px;
+  transform: rotate(45deg);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+/* Rotate arrow when active */
+.faq-question.active .arrow-icon {
+  transform: rotate(-135deg);
+}
+
+/* Answer Section */
+.faq-answer {
+  background: var(--faq-answer-bg);
+  padding: 0 18px;
+  max-height: 0;
+  overflow: hidden;
+  color: var(--faq-answer-text);
+  border-radius: 0 0 10px 10px;
+  font-size: 16px;
+  transition: max-height 0.3s ease, color 0.3s ease, background 0.3s ease;
+}
+
+/* Slider Wrapper */
+.slider {
+  position: relative;
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+  overflow: hidden;
+}
+
+/* Slide Container */
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+/* Each Slide */
+.slide {
+  min-width: 100%;
+  padding: 30px;
+  text-align: center;
+  background: #fdf7f7ff;
+  border-radius: 10px;
+  display: none;
+}
+
+.slide.active {
+  display: block;
+}
+
+.review {
+  font-size: 20px;
+  font-style: italic;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Controls */
+.control {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #000000a4;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 22px;
+  border-radius: 4px;
+}
+
+.prev {
+  left: 10px;
+}
+.next {
+  right: 10px;
+}
+
+/* Indicators (dots) */
+.indicators {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.indicators .dot {
+  height: 10px;
+  width: 10px;
+  background: #bbb;
+  margin: 0 6px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #333;
+}
+
+/* Theme Toggle Button */
+.theme-toggle-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.theme-toggle-btn:hover {
+  transform: scale(0.8);
+}
+
+/* Moon/Sun Icon (CSS-only) */
+.toggle-icon {
+  width: 22px;
+  height: 22px;
+  background: var(--toggle-icon);
+  mask-size: cover;
+  -webkit-mask-size: cover;
+  transition: 0.4s ease;
+}
+
+/* Light Theme (default) */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #222;
+  --card-bg: #f7f7f7;
+  --accent-color: #007bff;
+  --faq-bg: #ffffff; /* Question background */
+  --faq-bg-active: #f7f7f7; /* Active question background */
+  --faq-answer-bg: #f9fafb; /* Answer background */
+  --faq-text: #1f1f1f; /* Question text */
+  --faq-answer-text: #333; /* Answer text */
+  --faq-border: #dddddd; /* Border */
+  --arrow-color: #000000; /* Arrow color */
+  --nav-bg: #fdf7f7ff;
+  --nav-text: #333;
+  --nav-hover: #0d6efd;
+  --nav-active: #0d6efd;
+  --nav-active-border: #0d6efd;
+  --nav-hover-bg: rgba(255, 255, 255, 0.1); /* subtle hover bg */
+  --nav-active-bg: rgba(255, 255, 255, 0.18);
+  --toggle-icon: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>');
+}
+
+/* Dark Theme */
+.dark-theme {
+  --bg-color: #181818;
+  --text-color: #f1f1f1;
+  --card-bg: #2a2a2a;
+  --accent-color: #4da3ff;
+  --faq-bg: #181818;
+  --faq-bg-active: #282c30ff;
+  --faq-answer-bg: #2a2d33ff;
+  --faq-text: #f1f1f1;
+  --faq-answer-text: #f1f1f1;
+  --faq-border: #45484cff;
+  --arrow-color: #ffffff;
+  --nav-bg: #3b3838b3;
+  --nav-text: #e5e5e5;
+  --nav-hover: #8ab4ff; /* soft blue */
+  --nav-active: #8ab4ff;
+  --nav-active-border: #8ab4ff;
+  --toggle-icon: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>');
+  --toggle-background: #2a2a2acc;
+}
+
+/* Apply variables globally */
+body {
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Card example (uses theme variables) */
+.feature-card,
+.pricing-card,
+.slide {
+  background: var(--card-bg);
+  color: var(--text-color);
+  transition: 0.3s;
+}
